@@ -1,0 +1,7 @@
+.vscode/
+*.log
+.env
+.env.*
+*.pem
+*.key
+_site/
