@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+.font-serif-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.6s ease-out forwards;
+}
+
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.09) translate3d(-1%, -1%, 0);
+  }
+  100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 28s ease-in-out infinite;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(14px, -18px, 0) scale(1.06);
+  }
+}
+
+@keyframes floatReverse {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(-16px, 14px, 0) rotate(6deg);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+@keyframes ripplePulse {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 9s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 11s ease-in-out infinite;
+}
+
+.group:hover .animate-shimmer-sweep {
+  animation: shimmerSweep 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.group:hover .animate-icon-ripple {
+  animation: ripplePulse 1.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes goldGradientFlow {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gold-shimmer-text {
+  background: linear-gradient(90deg, #E5C17B 0%, #FFF1CE 45%, #C8963E 75%, #E5C17B 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldGradientFlow 6s ease-in-out infinite;
+}
+
+@keyframes scrollWheelBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  60% {
+    transform: translateY(8px);
+    opacity: 0.25;
+  }
+}
+
+.animate-scroll-wheel {
+  animation: scrollWheelBounce 1.8s ease-in-out infinite;
+}
+
+@keyframes glowPulseRing {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(200, 150, 62, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(200, 150, 62, 0);
+  }
+}
+
+.animate-cta-glow {
+  animation: glowPulseRing 2.8s infinite;
+}
+
+.bg-tapis-weave {
+  background-image: url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C8963E' stroke-width='0.75'%3E%3Cpath d='M36 0L72 36L36 72L0 36Z'/%3E%3Cpath d='M36 12L60 36L36 60L12 36Z'/%3E%3Cpath d='M36 24L48 36L36 48L24 36Z'/%3E%3Ccircle cx='36' cy='36' r='2'/%3E%3Cpath d='M0 0L12 12M72 0L60 12M0 72L12 60M72 72L60 60'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-topographic-contours {
+  background-image: url("data:image/svg+xml,%3Csvg width='320' height='320' viewBox='0 0 320 320' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23082F49' stroke-width='0.7'%3E%3Cpath d='M-40 60 C 40 20, 110 110, 190 70 C 260 35, 300 90, 360 60'/%3E%3Cpath d='M-40 120 C 50 85, 120 175, 205 130 C 275 95, 310 145, 360 120'/%3E%3Cpath d='M-40 185 C 60 150, 135 235, 215 190 C 280 155, 315 205, 360 185'/%3E%3Cpath d='M-40 250 C 55 215, 125 295, 210 255 C 275 225, 315 265, 360 250'/%3E%3Cellipse cx='160' cy='160' rx='95' ry='48' transform='rotate(-14 160 160)'/%3E%3Cellipse cx='160' cy='160' rx='55' ry='26' transform='rotate(-14 160 160)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-constellation-grid {
+  background-image:
+    radial-gradient(rgba(229, 193, 123, 0.22) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 36px 36px, 144px 144px, 144px 144px;
+}
